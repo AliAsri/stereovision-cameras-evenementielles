@@ -1,0 +1,14 @@
+# Seuls le code et les résultats JSON sont publiés.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/src/
+!/scripts/
+!/outputs/
+!/media/
+
+__pycache__/
+*.pyc
+/runs/

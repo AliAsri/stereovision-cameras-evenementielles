@@ -1,0 +1,95 @@
+{
+ "zurich_city_09_e (test)": {
+  "etapes": 407,
+  "pixels": {
+   "n": 47136,
+   "epe_moy": 34.29319763183594,
+   "epe_med": 10.236328125,
+   "sup_1px": 0.7044933808553971,
+   "sup_3px": 0.5709012219959266,
+   "rel_med": 0.4880024790763855
+  },
+  "objets": {
+   "tous": {
+    "detectes": 851,
+    "avec_verite": 756,
+    "rel_med": 0.08912186960276333,
+    "sup_10": 0.458994708994709,
+    "sup_25": 0.3373015873015873
+   },
+   "mobiles": {
+    "detectes": 589,
+    "avec_verite": 548,
+    "rel_med": 0.09314482871604818,
+    "sup_10": 0.46897810218978103,
+    "sup_25": 0.3175182481751825
+   }
+  },
+  "objets_interieur": {
+   "tous": {
+    "detectes": 851,
+    "avec_verite": 728,
+    "rel_med": 0.09118996067110163,
+    "sup_10": 0.46016483516483514,
+    "sup_25": 0.3021978021978022
+   },
+   "mobiles": {
+    "detectes": 589,
+    "avec_verite": 537,
+    "rel_med": 0.09769417475728162,
+    "sup_10": 0.48417132216014896,
+    "sup_25": 0.2905027932960894
+   }
+  },
+  "distance": {
+   "classes": {
+    "proche": {
+     "vrais": 47,
+     "rappel": 0.9574468085106383,
+     "mesures": 68,
+     "rel_med": 0.0795846767526455,
+     "sup_25": 0.25
+    },
+    "moyen": {
+     "vrais": 349,
+     "rappel": 0.8825214899713467,
+     "mesures": 274,
+     "rel_med": 0.06971896929082327,
+     "sup_25": 0.2737226277372263
+    },
+    "loin": {
+     "vrais": 327,
+     "rappel": 0.7614678899082569,
+     "mesures": 206,
+     "rel_med": 0.16424940191387558,
+     "sup_25": 0.39805825242718446
+    },
+    "sans LiDAR": {
+     "vrais": 231,
+     "rappel": 0.341991341991342,
+     "mesures": 0,
+     "rel_med": null,
+     "sup_25": null
+    }
+   },
+   "priorite": {
+    "tous": {
+     "objets": 756,
+     "classe_juste": 517,
+     "proches": 114,
+     "proches_annonces_plus_loin": 8,
+     "annonces_proches": 256,
+     "annonces_proches_a_tort": 150
+    },
+    "mobiles": {
+     "objets": 548,
+     "classe_juste": 377,
+     "proches": 68,
+     "proches_annonces_plus_loin": 4,
+     "annonces_proches": 164,
+     "annonces_proches_a_tort": 100
+    }
+   }
+  }
+ }
+}

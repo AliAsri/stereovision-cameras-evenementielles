@@ -1,0 +1,95 @@
+{
+ "zurich_city_09_e (test)": {
+  "etapes": 407,
+  "pixels": {
+   "n": 47136,
+   "epe_moy": 34.29319763183594,
+   "epe_med": 10.236328125,
+   "sup_1px": 0.7044933808553971,
+   "sup_3px": 0.5709012219959266,
+   "rel_med": 0.4880024790763855
+  },
+  "objets": {
+   "tous": {
+    "detectes": 851,
+    "avec_verite": 756,
+    "rel_med": 0.08203458732407033,
+    "sup_10": 0.42857142857142855,
+    "sup_25": 0.2923280423280423
+   },
+   "mobiles": {
+    "detectes": 589,
+    "avec_verite": 548,
+    "rel_med": 0.08842405913978499,
+    "sup_10": 0.4489051094890511,
+    "sup_25": 0.2791970802919708
+   }
+  },
+  "objets_interieur": {
+   "tous": {
+    "detectes": 851,
+    "avec_verite": 728,
+    "rel_med": 0.08551466198913388,
+    "sup_10": 0.4326923076923077,
+    "sup_25": 0.25824175824175827
+   },
+   "mobiles": {
+    "detectes": 589,
+    "avec_verite": 537,
+    "rel_med": 0.09430583003952575,
+    "sup_10": 0.46368715083798884,
+    "sup_25": 0.25139664804469275
+   }
+  },
+  "distance": {
+   "classes": {
+    "proche": {
+     "vrais": 47,
+     "rappel": 0.9574468085106383,
+     "mesures": 68,
+     "rel_med": 0.0795846767526455,
+     "sup_25": 0.23529411764705882
+    },
+    "moyen": {
+     "vrais": 349,
+     "rappel": 0.8825214899713467,
+     "mesures": 274,
+     "rel_med": 0.06778028077696616,
+     "sup_25": 0.22627737226277372
+    },
+    "loin": {
+     "vrais": 327,
+     "rappel": 0.7614678899082569,
+     "mesures": 206,
+     "rel_med": 0.14888029907084788,
+     "sup_25": 0.3640776699029126
+    },
+    "sans LiDAR": {
+     "vrais": 231,
+     "rappel": 0.341991341991342,
+     "mesures": 0,
+     "rel_med": null,
+     "sup_25": null
+    }
+   },
+   "priorite": {
+    "tous": {
+     "objets": 756,
+     "classe_juste": 546,
+     "proches": 114,
+     "proches_annonces_plus_loin": 9,
+     "annonces_proches": 220,
+     "annonces_proches_a_tort": 115
+    },
+    "mobiles": {
+     "objets": 548,
+     "classe_juste": 396,
+     "proches": 68,
+     "proches_annonces_plus_loin": 5,
+     "annonces_proches": 142,
+     "annonces_proches_a_tort": 79
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "zurich_city_04_e": {
+  "distance_etape": {
+   "mesures": 240,
+   "erreur_mediane": 0.0383778258778259,
+   "sup_25": 0.0875,
+   "ecart_signe_approche": 0.016659122127872128,
+   "variation_par_etape": 0.044219087945517356
+  },
+  "distance_moyennee": {
+   "mesures": 240,
+   "erreur_mediane": 0.04399215963717373,
+   "sup_25": 0.09166666666666666,
+   "ecart_signe_approche": 0.04620301453687636,
+   "variation_par_etape": 0.014633462121776374
+  },
+  "voiture": {
+   "mesures": 131,
+   "erreur_mediane_kmh": 0.9702490262522957,
+   "erreur_p90_kmh": 2.329561221607203,
+   "erreur_relative_mediane": 0.025392912745414595,
+   "vraie_mediane_kmh": 40.10196707511812
+  },
+  "objets": {
+   "mesures": 36,
+   "sans_vitesse": 9,
+   "objets": 4,
+   "erreur_mediane_kmh": 5.774104941586521,
+   "ic95_kmh": [
+    2.8021727919382777,
+    8.70459671449605
+   ],
+   "erreur_p75_kmh": 12.082857701565775,
+   "biais_kmh": 1.2644367353683685,
+   "vraie_mediane_kmh": 34.66262841138965
+  }
+ },
+ "zurich_city_09_b": {
+  "distance_etape": {
+   "mesures": 400,
+   "erreur_mediane": 0.0745271381578948,
+   "sup_25": 0.2125,
+   "ecart_signe_approche": -0.0028175212132154903,
+   "variation_par_etape": 0.10125060083544973
+  },
+  "distance_moyennee": {
+   "mesures": 400,
+   "erreur_mediane": 0.07101050525158259,
+   "sup_25": 0.195,
+   "ecart_signe_approche": 0.01154944844252137,
+   "variation_par_etape": 0.0298540701720927
+  },
+  "voiture": {
+   "mesures": 180,
+   "erreur_mediane_kmh": 1.2205307870390147,
+   "erreur_p90_kmh": 3.808414696178232,
+   "erreur_relative_mediane": 0.03211046716018197,
+   "vraie_mediane_kmh": 38.32628401632147
+  },
+  "objets": {
+   "mesures": 47,
+   "sans_vitesse": 18,
+   "objets": 10,
+   "erreur_mediane_kmh": 6.429767532429162,
+   "ic95_kmh": [
+    5.541569589905571,
+    16.539223163949885
+   ],
+   "erreur_p75_kmh": 16.998127841971872,
+   "biais_kmh": 5.541569589905571,
+   "vraie_mediane_kmh": 14.67278013469333
+  }
+ },
+ "ensemble": {
+  "distance_etape": {
+   "mesures": 640,
+   "erreur_mediane": 0.06057981927710854,
+   "sup_25": 0.165625,
+   "ecart_signe_approche": 0.0024333970424608165,
+   "variation_par_etape": 0.08214456636646064
+  },
+  "distance_moyennee": {
+   "mesures": 640,
+   "erreur_mediane": 0.056008495972238004,
+   "sup_25": 0.15625,
+   "ecart_signe_approche": 0.016869080395130243,
+   "variation_par_etape": 0.024755038999457416
+  },
+  "voiture": {
+   "mesures": 311,
+   "erreur_mediane_kmh": 1.0956523448835662,
+   "erreur_p90_kmh": 2.99128491540534,
+   "erreur_relative_mediane": 0.02855761916636628,
+   "vraie_mediane_kmh": 39.28723754945109
+  },
+  "objets": {
+   "mesures": 83,
+   "sans_vitesse": 27,
+   "objets": 14,
+   "erreur_mediane_kmh": 6.266179607416899,
+   "ic95_kmh": [
+    5.108587408342511,
+    9.705782449266824
+   ],
+   "erreur_p75_kmh": 15.165198517431675,
+   "biais_kmh": 4.53715853158637,
+   "vraie_mediane_kmh": 25.872490337323423
+  }
+ }
+}
